@@ -30,7 +30,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [Duet.h](https://github.com/DanielArndt0/Duet/blob/main/include/Duet.h) from the repository and add it to your project's include directory.
+Download [Duet.h](https://github.com/ccl-libs/duet/blob/main/include/Duet.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "Duet.h"`. No additional dependencies or separate compilation are required.
 
@@ -45,7 +45,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     Duet
-    GIT_REPOSITORY https://github.com/DanielArndt0/Duet.git
+    GIT_REPOSITORY https://github.com/ccl-libs/duet.git
     GIT_TAG v1.0.0
 )
 
